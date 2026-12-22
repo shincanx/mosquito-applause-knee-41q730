@@ -1,4 +1,4 @@
-"""Applause Behind the Knee: a 3:21 a.m. bow after the kick."""
+"""Applause Behind the Knee: the mosquito takes its 3:21 a.m. bow."""
 
 import os
 
